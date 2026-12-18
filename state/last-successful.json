@@ -4,12 +4,12 @@
     "TV": {
       "repository": "iptvorganization/TV",
       "branch": "fongmi",
-      "sha": "94118276821ecbec16cf26a6dd47729e6e346792"
+      "sha": "47470efd3091e62041373a77a1b03e9c505e9eae"
     },
     "media": {
       "repository": "iptvorganization/media",
       "branch": "codec-support",
-      "sha": "f35d04172f570aed7c09ed9c5d0c0cd5c11f0615"
+      "sha": "e9022190792295ddf61134553a11441e8b0f7580"
     },
     "VividLib": {
       "repository": "iptvorganization/VividLib",
